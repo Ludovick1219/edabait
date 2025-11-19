@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping Cart</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="cart">
+      <div class="cart-item">
+        <img src="image1.jpg" alt="Product" />
+        <div class="details">
+          <h3>Stylish T-Shirt</h3>
+          <p class="price">$19.99</p>
+        </div>
+        <div class="quantity-buttons">
+          <i class="fas fa-minus-circle"></i>
+          <span class="quantity">1</span>
+          <i class="fas fa-plus-circle"></i>
+        </div>
+        <i class="fas fa-trash-alt delete"></i>
+        <i class="far fa-heart like"></i>
+      </div>
+
+      <div class="cart-item">
+        <img src="image2.jpg" alt="Product" />
+        <div class="details">
+          <h3>Blue Jeans</h3>
+          <p class="price">$49.99</p>
+        </div>
+        <div class="quantity-buttons">
+          <i class="fas fa-minus-circle"></i>
+          <span class="quantity">2</span>
+          <i class="fas fa-plus-circle"></i>
+        </div>
+        <i class="fas fa-trash-alt delete"></i>
+        <i class="far fa-heart like"></i>
+      </div>
+
+      <div class="total-price">
+        <h2>Total: $<span id="total">89.97</span></h2>
+      </div>
+    </div>
+
+    <script src="shopping-cart.js"></script>
+  </body>
+</html>
